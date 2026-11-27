@@ -82,8 +82,8 @@ Risk levels describe ranges of the same predicted probability:
 | Risk level | Predicted churn probability |
 |---|---:|
 | Low | 25% or less |
-| Moderate | Above 25% to below 50% |
-| Elevated | 50% to 80% |
+| Moderate | Above 25% to 50% |
+| Elevated | Above 50% to 80% |
 | High | Above 80% |
 
 ![Actual Churn Counts by Predicted Churn Probability Range](assets/risk_analyze.png)

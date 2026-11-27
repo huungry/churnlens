@@ -45,7 +45,6 @@ XGB_param = {'n_estimators' : [100, 200, 300, 400, 500],
             }
 
 #Search for best tuning model performance in each model by cross validation and evaluated by f1 score
-#XGB has the largest grid, so give the searches enough samples for a fair comparison
 LR_search = RandomizedSearchCV(models.get('Logistic Regression'), param_distributions=LR_param, cv=5, scoring='f1', random_state=42, n_jobs=-1, n_iter=20)
 RF_search = RandomizedSearchCV(models.get('Random Forest'), param_distributions=RF_param, cv=5, scoring='f1', random_state=42, n_jobs=-1, n_iter=25)
 XGB_search = RandomizedSearchCV(models.get('XGBoost'), param_distributions=XGB_param, cv=5, scoring='f1', random_state=42, n_jobs=-1, n_iter=25)
