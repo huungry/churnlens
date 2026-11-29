@@ -8,7 +8,7 @@ y_pred = joblib.load('model/y_pred.joblib')
 cm = confusion_matrix(y_test, y_pred)
 print(cm)
 
-dis = ConfusionMatrixDisplay(confusion_matrix=cm, display_labels=['Actually No Churn (0)', 'Actually Churn (1)'])
+dis = ConfusionMatrixDisplay(confusion_matrix=cm, display_labels=['No Churn (0)', 'Churn (1)'])
 
 fig, ax = plt.subplots(figsize=(8, 5)) 
 dis.plot(cmap=plt.cm.Blues, ax=ax)
